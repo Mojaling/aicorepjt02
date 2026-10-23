@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자연어 조건 탐색 · EIP·ERC 표준 탐색기 예상 화면</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1C4FB8}a:hover{color:#123A8A}
+</style>
+</head>
+<body>
+<nav aria-label="예상 화면 목록" style="display:flex;flex-wrap:wrap;gap:8px 16px;padding:10px 16px;background:#31333F;font-family:'Source Sans 3',system-ui,sans-serif;font-size:14px"><a href="01_표준질의응답.html" style="color:#FFFFFF">표준 질의응답</a><a href="02_두표준비교.html" style="color:#FFFFFF">두 표준 비교</a><a href="03_자연어조건탐색.html" style="color:#FFFFFF">자연어 조건 탐색</a><a href="04_진행상태와안내.html" style="color:#FFFFFF">진행 상태와 안내</a></nav>
+<div style="display: flex; flex-wrap: wrap; min-height: 1100px; background: #FFFFFF; font-family: 'Source Sans 3', system-ui, sans-serif; color: #31333F; font-size: 16px; line-height: 1.55">
+
+<aside aria-label="사이드바" style="flex: 1 1 260px; background: #F0F2F6; padding: 32px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 2px">
+<div style="font-size: 21px; font-weight: 700">EIP·ERC 표준 탐색기</div>
+<div style="font-size: 14px; color: #5C5F6E">원문 근거로 답하는 이더리움 표준 안내</div>
+</div>
+<section aria-label="색인 현황" style="background: #FFFFFF; border-radius: 8px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; font-size: 14px">
+<div style="font-size: 13px; font-weight: 600; color: #5C5F6E">색인 현황</div>
+<div style="display: flex; justify-content: space-between; gap: 8px"><span>표준 메타데이터</span><strong>356건</strong></div>
+<div style="display: flex; justify-content: space-between; gap: 8px"><span>Final / Review</span><span>284 / 72</span></div>
+<div style="font-size: 13px; color: #5C5F6E">수집 기준일 2026-10-21</div>
+</section>
+<fieldset style="border: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
+<legend style="font-size: 14px; font-weight: 600; padding: 0; margin-bottom: 6px">보기</legend>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input type="radio" name="mode-exp"> 표준 하나 질의응답</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input type="radio" name="mode-exp"> 두 표준 비교</label>
+<label style="display: flex; align-items: center; gap: 8px; min-height: 32px"><input type="radio" name="mode-exp" checked="checked"> 자연어로 표준 찾기</label>
+</fieldset>
+<div style="font-size: 12px; color: #5C5F6E; line-height: 1.5; margin-top: auto">출처: ethereum/EIPs·ERCs (CC0)</div>
+</aside>
+
+<main style="flex: 999 1 560px; min-width: 0; padding: 36px 48px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; justify-content: flex-end">
+<span style="font-size: 13px; color: #5C5F6E; border: 1px dashed #A3A7B4; border-radius: 999px; padding: 3px 12px">예상 화면 · 선정 이유 문구는 예시</span>
+</div>
+
+<header style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 700">자연어로 표준 찾기</h1>
+<div style="font-size: 15px; color: #5C5F6E">만들려는 기능과 조건을 문장으로 적으면 맞는 표준만 골라 보여줍니다</div>
+</header>
+
+<form style="display: flex; flex-direction: column; gap: 6px">
+<label for="nl-query" style="font-size: 14px; font-weight: 600">찾는 조건</label>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<input id="nl-query" type="text" value="NFT를 기간을 정해 빌려주는 기능에 쓸 수 있는 Final 표준" style="flex: 1 1 360px; min-width: 0; font: inherit; font-size: 16px; padding: 10px 14px; border: 1px solid #C9CCD5; border-radius: 8px; color: #31333F; min-height: 44px; box-sizing: border-box">
+<button type="button" style="flex: 0 0 auto; font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 0 22px; border: none; border-radius: 8px; background: #C92A2A; color: #FFFFFF; cursor: pointer">찾기</button>
+</div>
+</form>
+
+<section aria-label="해석된 조건" style="background: #E8F1FB; color: #1B4F8A; border-radius: 8px; padding: 12px 16px; display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 15px">
+<div><strong>명시 조건</strong> 상태 = Final <span style="color: #3B5F86">(메타데이터로 다시 확인)</span></div>
+<div><strong>의미 조건</strong> NFT 대여 · 기간이 제한된 사용 권한</div>
+<div style="color: #3B5F86">메타데이터 색인에서 후보 [N]개 검색 → LLM이 조건에 맞는 항목만 선별</div>
+</section>
+
+<section aria-label="조건에 맞는 표준" style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 20px; font-weight: 700">조건에 맞는 표준 2개</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+
+<article style="flex: 1 1 340px; border: 1px solid #E1E3EA; border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="background: #E3EEFF; color: #1C4FB8; border-radius: 999px; padding: 1px 10px; font-size: 13px; font-weight: 600">Final</span>
+<span style="font-size: 13px; color: #5C5F6E">requires ERC-165, ERC-721</span>
+</div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3">ERC-4907 · Rental NFT, an Extension of EIP-721</h3>
+<div style="font-size: 14px; color: #5C5F6E">원문 설명 · “Add a time-limited role with restricted permissions to EIP-721 tokens.”</div>
+<div style="font-size: 15px"><strong>선정 이유</strong> ERC-721 토큰에 기간이 제한된 역할을 더한다는 설명이 ‘기간을 정해 빌려주는 기능’과 맞습니다.</div>
+<a href="01_표준질의응답.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #C9CCD5; border-radius: 8px; text-decoration: none; font-weight: 600">이 표준으로 질문하기</a>
+</article>
+
+<article style="flex: 1 1 340px; border: 1px solid #E1E3EA; border-radius: 10px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<span style="background: #E3EEFF; color: #1C4FB8; border-radius: 999px; padding: 1px 10px; font-size: 13px; font-weight: 600">Final</span>
+<span style="font-size: 13px; color: #5C5F6E">requires ERC-165, ERC-1155</span>
+</div>
+<h3 style="margin: 0; font-size: 19px; line-height: 1.3">ERC-5006 · Rental NFT, NFT User Extension</h3>
+<div style="font-size: 14px; color: #5C5F6E">원문 설명 · “Add a user role with restricted permissions to ERC-1155 tokens”</div>
+<div style="font-size: 15px"><strong>선정 이유</strong> ERC-1155 토큰에 권한이 제한된 사용자 역할을 더합니다. 기간 제한은 설명에서 확인되지 않아 원문 확인이 필요합니다.</div>
+<a href="01_표준질의응답.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid #C9CCD5; border-radius: 8px; text-decoration: none; font-weight: 600">이 표준으로 질문하기</a>
+</article>
+
+</div>
+</section>
+
+<details style="border: 1px solid #E1E3EA; border-radius: 8px" open="open">
+<summary style="cursor: pointer; padding: 12px 16px; font-size: 15px; font-weight: 600">검색됐지만 조건과 맞지 않아 뺀 후보</summary>
+<div style="display: flex; flex-direction: column; gap: 8px; padding: 4px 16px 16px; font-size: 15px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline"><span style="background: #E3EEFF; color: #1C4FB8; border-radius: 4px; padding: 0 8px; font-size: 13px; font-weight: 600">Final</span><span>ERC-5007 · Time NFT, ERC-721 Time Extension</span><span style="color: #5C5F6E">— 시작·종료 시각을 더하는 확장. 대여 권한은 설명에서 확인되지 않음</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline"><span style="background: #E3EEFF; color: #1C4FB8; border-radius: 4px; padding: 0 8px; font-size: 13px; font-weight: 600">Final</span><span>ERC-5725 · Transferable Vesting NFT</span><span style="color: #5C5F6E">— 시간에 따라 기초 토큰을 지급하는 베스팅 NFT. 대여가 아님</span></div>
+<div style="font-size: 14px; color: #5C5F6E">탐색 대상은 Final·Review 표준입니다. Stagnant 상태인 대여 표준(예: ERC-5501)은 목록에 나오지 않습니다.</div>
+</div>
+</details>
+</main>
+</div>
+</body>
+</html>

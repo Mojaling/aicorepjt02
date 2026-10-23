@@ -1,0 +1,42 @@
+# 설정값을 바꿨을 때의 차이 (2026-10-23 14:37)
+$ python scripts/verify_settings.py
+
+① 청크 설정을 바꿔 ERC-721 원문을 임시 색인에 색인
+   임시 색인: C:\Users\SSAFY\AppData\Local\Temp\eip_rechunk_65lueiel (실제 색인은 그대로)
+   청크   500자 / 중복 100자 → 색인한 청크  92개 (색인에 남은 청크 92개)
+   청크  1000자 / 중복 200자 → 색인한 청크  48개 (색인에 남은 청크 48개)
+   청크  1500자 / 중복 300자 → 색인한 청크  30개 (색인에 남은 청크 30개)
+   같은 문서를 다시 색인하면 이전 청크를 지우고 넣으므로, 남은 청크 수가 그 설정의 청크 수와 같다.
+
+② 같은 질문(ERC-721 · “tokenURI는 꼭 구현해야 하나요?”)에 원문 Top-k 를 바꿔 근거 목록 비교 (실제 색인: C:\Users\SSAFY\eip-explorer\chroma)
+   [Top-k 3] 근거 11건
+      [근거  1] (메타데이터) ERC-721: Non-Fungible Token Standard › 메타데이터
+      [근거  2] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  3] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  4] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  5] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale
+      [근거  6] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale
+      [근거  7] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification › Caveats
+      [근거  8] (표준 원문) ERC-1046: tokenURI Interoperability › Abstract
+      [근거  9] (표준 원문) ERC-5169: Client Script URI for Token Co › Specification
+      [근거 10] (표준 원문) ERC-3525: Semi-Fungible Token › Specification › Metadata › Metadata Extensions
+      [근거 11] (표준 원문) ERC-3525: Semi-Fungible Token › Specification › Metadata › Metadata Extensions
+   [Top-k 6] 근거 17건
+      [근거  1] (메타데이터) ERC-721: Non-Fungible Token Standard › 메타데이터
+      [근거  2] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  3] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  4] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification
+      [근거  5] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale
+      [근거  6] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale
+      [근거  7] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification › Caveats
+      [근거  8] (표준 원문) ERC-721: Non-Fungible Token Standard › References  ← Top-k 6에서 추가
+      [근거  9] (표준 원문) ERC-721: Non-Fungible Token Standard › References  ← Top-k 6에서 추가
+      [근거 10] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale  ← Top-k 6에서 추가
+      [근거 11] (표준 원문) ERC-721: Non-Fungible Token Standard › Rationale  ← Top-k 6에서 추가
+      [근거 12] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification  ← Top-k 6에서 추가
+      [근거 13] (표준 원문) ERC-721: Non-Fungible Token Standard › Specification  ← Top-k 6에서 추가
+      [근거 14] (표준 원문) ERC-1046: tokenURI Interoperability › Abstract
+      [근거 15] (표준 원문) ERC-5169: Client Script URI for Token Co › Specification
+      [근거 16] (표준 원문) ERC-3525: Semi-Fungible Token › Specification › Metadata › Metadata Extensions
+      [근거 17] (표준 원문) ERC-3525: Semi-Fungible Token › Specification › Metadata › Metadata Extensions
+   Top-k 6에서 새로 들어온 근거 6건

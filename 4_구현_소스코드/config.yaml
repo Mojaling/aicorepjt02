@@ -1,0 +1,41 @@
+# 실행 설정. 값을 바꿔 검색·근거 품질을 비교한다. (요구사항 2.5절, F2005·F2006)
+# API 키는 여기가 아니라 .env 의 GMS_KEY 에 둔다. (NF2003)
+
+gms:
+  base_url: https://gms.ssafy.io/gmsapi/api.openai.com/v1/
+  chat_model: gpt-5.4-nano
+  compare_chat_model: gpt-5.4-mini           # 두 표준 비교표 생성용. 양쪽 근거를 칸마다 맞추는 일이 nano 에는 버겁다
+  explore_chat_model: gpt-5.4-mini           # 자연어 탐색에서 후보 20개 중 조건에 맞는 표준을 고를 때
+  embedding_model: text-embedding-3-small   # GMS에서 확인: -small 1536차원, -large 3072차원
+
+data:
+  eips_path: data/eips.json
+
+vectorstore:
+  persist_dir: data/chroma   # 경로에 한글 등 ASCII 밖 문자가 있으면 %LOCALAPPDATA%/eip-explorer/chroma 를 쓴다 (.env 의 CHROMA_DIR 로 지정 가능)
+  metadata_collection: eip_metadata
+  document_collection: eip_documents
+
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 200
+
+collection:                  # 관련 문서 수집 (F2003·F2004)
+  log_path: data/collection_log.json
+  run_log_path: data/logs/collect_runs.jsonl
+  ethorg_index_path: data/ethorg_docs.json
+  max_queries: 4                     # 검색어 추출 프롬프트가 내는 검색어 수 상한
+  max_related_standards: 8           # 출처별 후보 수 상한
+  max_ethorg_docs: 5
+  max_magicians_topics: 6
+  max_selected: 4                    # 후보 선별 프롬프트가 고를 수 있는 문서 수 상한
+  magicians_max_posts: 20
+  max_doc_chars: 40000
+
+retrieval:
+  top_k: 6                  # 검색어 하나로 한 범위를 검색할 때 (scripts·실험용)
+  top_k_original: 6         # 질문 처리: 표준마다 선택 표준 원문에서 가져올 청크 수
+  top_k_related: 3          # 질문 처리: 표준마다 관련 문서에서 가져올 청크 수
+  search_type: mmr          # similarity | mmr (F2014)
+  mmr_fetch_k: 30           # MMR 후보 수 (검색어마다)
+  mmr_lambda: 0.7           # 1에 가까울수록 관련성, 0에 가까울수록 다양성

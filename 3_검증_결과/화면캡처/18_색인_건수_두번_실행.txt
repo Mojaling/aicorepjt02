@@ -1,0 +1,14 @@
+# 메타데이터 색인을 두 번 실행해 건수 비교 · 항목 1건의 색인 텍스트 (2026-10-23 14:37)
+
+$ python scripts/build_index.py   (1회째)
+로드한 항목 356건 · 색인 전 356건 → 색인 후 356건
+
+$ python scripts/build_index.py   (2회째)
+로드한 항목 356건 · 색인 전 356건 → 색인 후 356건
+
+$ python scripts/build_index.py --show 721
+ERC-721: Non-Fungible Token Standard
+상태: Final · 유형: Standards Track · 분류: ERC
+요약(Abstract): The following standard allows for the implementation of a standard API for NFTs within smart contracts. This standard provides basic functionality to track and transfer NFTs.
+주제: 토큰, NFT
+의존 표준: EIP-165

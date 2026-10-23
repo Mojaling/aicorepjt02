@@ -1,0 +1,740 @@
+[
+ {
+  "key": "beanstalk-2022",
+  "dfhl": {
+   "raw_date": "20220416",
+   "name": "BeanstalkFarms",
+   "raw_label": "DAO + Flashloan",
+   "lost_raw": "$182 million",
+   "reference_urls": [
+    "https://rekt.news/beanstalk-rekt/",
+    "https://medium.com/uno-re/beanstalk-farms-hacked-total-damage-is-182-million-b699dd3e5c8",
+    "https://twitter.com/peckshield/status/1515680335769456640",
+    "https://etherscan.io/tx/0x68cdec0ac76454c3b0f7af0b8a3895db00adf6daaf3b50a99716858c4fa54c6f",
+    "https://etherscan.io/tx/0xcd314668aaa9bbfebaf1a0bd2b6553d01dd58899c508d4729fa7311dc5d33ad7"
+   ]
+  },
+  "defillama": {
+   "date": "2022-04-17",
+   "name": "Beanstalk",
+   "classification": "Governance",
+   "technique": "Flashloan Governance Attack",
+   "amount_usd": 181000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "official",
+    "url": "https://bean.money/blog/beanstalk-governance-exploit",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 2160,
+    "usable": true
+   },
+   {
+    "kind": "official",
+    "url": "https://docs.bean.money/disclosures",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 19680,
+    "usable": true
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://rekt.news/beanstalk-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5425,
+    "usable": true
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://medium.com/uno-re/beanstalk-farms-hacked-total-damage-is-182-million-b699dd3e5c8",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "analysis",
+    "url": "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-beanstalk-governance-attack-april-2022/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 24912,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-beanstalk-hack-april-2022",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5177,
+    "usable": true
+   },
+   {
+    "kind": "wikipedia-ko",
+    "url": "https://ko.wikipedia.org/wiki/암호화폐와_범죄",
+    "status": 200,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false,
+    "note": "사건당 1문단 언급뿐"
+   }
+  ],
+  "usable_docs": 5,
+  "usable_chars": 57354
+ },
+ {
+  "key": "ronin-2022",
+  "dfhl": {
+   "raw_date": "20220329",
+   "name": "Ronin Network",
+   "raw_label": "Bridge",
+   "lost_raw": "$624 million",
+   "reference_urls": [
+    "https://rekt.news/ronin-rekt/",
+    "https://etherscan.io/tx/0xc28fad5e8d5e0ce6a2eaf67b6687be5d58113e16be590824d6cfa1a94467d0b7",
+    "https://etherscan.io/tx/0xed2c72ef1a552ddaec6dd1f5cddf0b59a8f37f82bdda5257d9c7c37db7bb9b08"
+   ]
+  },
+  "defillama": {
+   "date": "2022-03-23",
+   "name": "Ronin Bridge",
+   "classification": "Key Compromise",
+   "technique": "Validator Key Compromised",
+   "amount_usd": 624000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "official",
+    "url": "https://roninchain.com/blog/posts/back-to-building-ronin-security-breach-6513cc78a5edc1001b03c364",
+    "status": 404,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "official",
+    "url": "https://roninchain.com/blog/posts/community-alert-ronin-validators-6513cc78a5edc1001b03c366",
+    "status": 404,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://rekt.news/ronin-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 4519,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://slowmist.medium.com/ronin-exploit-largest-crypto-hack-to-date-8b7c581e38fd",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-ronin-hack-march-2022",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 6109,
+    "usable": true
+   },
+   {
+    "kind": "wikipedia-ko",
+    "url": "https://ko.wikipedia.org/wiki/암호화폐와_범죄",
+    "status": 200,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false,
+    "note": "사건당 1문단 언급뿐"
+   }
+  ],
+  "usable_docs": 2,
+  "usable_chars": 10628
+ },
+ {
+  "key": "nomad-2022",
+  "dfhl": {
+   "raw_date": "20220802",
+   "name": "Nomad Bridge",
+   "raw_label": "Business Logic Flaw : Incorrect acceptable merkle-root checks",
+   "lost_raw": "Multiple ERC-20 Tokens (~152M US$)",
+   "reference_urls": [
+    "https://twitter.com/samczsun/status/1554252024723546112",
+    "https://www.certik.com/resources/blog/28fMavD63CpZJOKOjb9DX3-nomad-bridge-exploit-incident-analysis",
+    "https://blog.coinbase.com/nomad-bridge-incident-analysis-899b425b0f34"
+   ]
+  },
+  "defillama": {
+   "date": "2022-08-01",
+   "name": "Nomad",
+   "classification": "Bridge & Cross-Chain",
+   "technique": "Forged Proof",
+   "amount_usd": 190000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "official",
+    "url": "https://medium.com/nomad-xyz-blog/nomad-bridge-hack-root-cause-analysis-875ad2e5aacd",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://www.certik.com/resources/blog/28fMavD63CpZJOKOjb9DX3-nomad-bridge-exploit-incident-analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5615,
+    "usable": true
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://blog.coinbase.com/nomad-bridge-incident-analysis-899b425b0f34",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "analysis",
+    "url": "https://immunefi.com/blog/bug-fix-reviews/hack-analysis-nomad-bridge-august-2022/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 15938,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/nomad-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5942,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-nomad-hack-august-2022",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5352,
+    "usable": true
+   },
+   {
+    "kind": "official(RSS)",
+    "url": "https://medium.com/feed/nomad-xyz-blog#Nomad Bridge Hack: Root Cause Analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 7874,
+    "usable": true
+   }
+  ],
+  "usable_docs": 5,
+  "usable_chars": 40721
+ },
+ {
+  "key": "qubit-2022",
+  "dfhl": {
+   "raw_date": "20220128",
+   "name": "Qubit Finance",
+   "raw_label": "Bridge address(0).safeTransferFrom() does not revert",
+   "lost_raw": "$80 million",
+   "reference_urls": [
+    "https://rekt.news/qubit-rekt/",
+    "https://medium.com/@QubitFin/protocol-exploit-report-305c34540fa3",
+    "https://etherscan.io/address/0xd01ae1a708614948b2b5e0b7ab5be6afa01325c7",
+    "https://etherscan.io/tx/0xac7292e7d0ec8ebe1c94203d190874b2aab30592327b6cc875d00f18de6f3133",
+    "https://bscscan.com/tx/0x50946e3e4ccb7d39f3512b7ecb75df66e6868b9af0eee8a7e4b61ef8a459518e"
+   ]
+  },
+  "defillama": {
+   "date": "2022-01-28",
+   "name": "Qubit",
+   "classification": "Input Validation",
+   "technique": "Missing Input Validation",
+   "amount_usd": 80000000,
+   "chain": [
+    "BSC"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "official",
+    "url": "https://medium.com/@QubitFin/protocol-exploit-report-305c34540fa3",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://rekt.news/qubit-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3511,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://slowmist.medium.com/our-analysis-of-the-80m-qubit-finance-exploit-b0f272cd8c25",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "analysis",
+    "url": "https://halborn.com/explained-the-qubit-hack-january-2022/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 2417,
+    "usable": false,
+    "note": "옛 주소, 본문 대신 메뉴만 추출됨"
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-qubit-hack-january-2022",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5274,
+    "usable": true
+   },
+   {
+    "kind": "official(RSS)",
+    "url": "https://medium.com/feed/@QubitFin#Protocol Exploit Report 1~4",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 34875,
+    "usable": true
+   },
+   {
+    "kind": "wikipedia-ko",
+    "url": "https://ko.wikipedia.org/wiki/암호화폐와_범죄",
+    "status": 200,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false,
+    "note": "사건당 1문단 언급뿐"
+   }
+  ],
+  "usable_docs": 3,
+  "usable_chars": 43660
+ },
+ {
+  "key": "inverse-2022",
+  "dfhl": {
+   "raw_date": "20220616",
+   "name": "InverseFinance",
+   "raw_label": "Flashloan & Price Oracle Manipulation",
+   "lost_raw": "53.2445 WBTC and 99,976.29 USDT",
+   "reference_urls": [
+    "https://twitter.com/peckshield/status/1537382891230883841",
+    "https://twitter.com/SlowMist_Team/status/1537602909512376321",
+    "https://blocksecteam.medium.com/price-oracle-manipulation-attack-on-inverse-finance-a5544218ea91",
+    "https://www.certik.com/resources/blog/6LbL57WA3iMNm8zd7q111R-inverse-finance-incident-analysis",
+    "https://etherscan.io/tx/0x958236266991bc3fe3b77feaacea120f172c0708ad01c7a715b255f218f9313c"
+   ]
+  },
+  "defillama": {
+   "date": "2022-06-16",
+   "name": "Inverse Finance Frontier",
+   "classification": "Oracle Manipulation",
+   "technique": "Spot Price Manipulation",
+   "amount_usd": 5800000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "dfhl",
+    "url": "https://blocksecteam.medium.com/price-oracle-manipulation-attack-on-inverse-finance-a5544218ea91",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "dfhl",
+    "url": "https://www.certik.com/resources/blog/6LbL57WA3iMNm8zd7q111R-inverse-finance-incident-analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3528,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://blocksec.com/blog/our-take-on-the-inverse-finance-security-incident-price-manipulation-attack",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3109,
+    "usable": true
+   },
+   {
+    "kind": "news",
+    "url": "https://www.theregister.com/2022/06/17/inverse_finance_heist/",
+    "status": 200,
+    "robots_ok": false,
+    "chars": 6742,
+    "usable": false,
+    "note": "robots.txt 차단"
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-inverse-finance-hack-june-2022",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 4838,
+    "usable": true
+   }
+  ],
+  "usable_docs": 3,
+  "usable_chars": 11475
+ },
+ {
+  "key": "euler-2023",
+  "dfhl": {
+   "raw_date": "20230313",
+   "name": "EulerFinance",
+   "raw_label": "Business Logic Flaw",
+   "lost_raw": "~$200M",
+   "reference_urls": [
+    "https://twitter.com/FrankResearcher/status/1635241475989721089",
+    "https://twitter.com/nomorebear/status/1635230621856600064",
+    "https://twitter.com/peckshield/status/1635229594596036608",
+    "https://twitter.com/BlockSecTeam/status/1635262150624305153"
+   ]
+  },
+  "defillama": {
+   "date": "2023-03-13",
+   "name": "Euler V1",
+   "classification": "Token & Share Accounting",
+   "technique": "Donation Attack",
+   "amount_usd": 197000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": 240000000
+  },
+  "documents": [
+   {
+    "kind": "official",
+    "url": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 79060,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/euler-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 4938,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.zellic.io/blog/euler-finance-exploit-analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 6066,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://medium.com/@omniscia.io/euler-finance-incident-post-mortem-1ce077c28454",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   }
+  ],
+  "usable_docs": 3,
+  "usable_chars": 90064
+ },
+ {
+  "key": "curve-2023",
+  "dfhl": {
+   "raw_date": "20230730",
+   "name": "Curve",
+   "raw_label": "Vyper Compiler Bug && Reentrancy",
+   "lost_raw": "~ $41M",
+   "reference_urls": [
+    "https://hackmd.io/@LlamaRisk/BJzSKHNjn"
+   ]
+  },
+  "defillama": {
+   "date": "2023-07-30",
+   "name": "Curve DEX",
+   "classification": "Reentrancy",
+   "technique": "Vyper Compiler Bug",
+   "amount_usd": 61700000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "dfhl",
+    "url": "https://hackmd.io/@LlamaRisk/BJzSKHNjn",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 18003,
+    "usable": true
+   },
+   {
+    "kind": "official",
+    "url": "https://hackmd.io/@vyperlang/HJUgNMhs2",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 28901,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://blocksec.com/blog/curve-incident-compiler-error-produces-faulty-bytecode-from-innocent-source-code",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 13007,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/curve-vyper-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 8082,
+    "usable": true
+   }
+  ],
+  "usable_docs": 4,
+  "usable_chars": 67993
+ },
+ {
+  "key": "platypus-2023",
+  "dfhl": {
+   "raw_date": "20230217",
+   "name": "Platypusdefi",
+   "raw_label": "Business Logic Flaw",
+   "lost_raw": "~$8.5M",
+   "reference_urls": [
+    "https://twitter.com/peckshield/status/1626367531480125440",
+    "https://twitter.com/spreekaway/status/1626319585040338953"
+   ]
+  },
+  "defillama": {
+   "date": "2023-02-16",
+   "name": "Platypus Finance",
+   "classification": "Protocol Logic",
+   "technique": "Unknown",
+   "amount_usd": 8500000,
+   "chain": [
+    "Avalanche"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": 222634
+  },
+  "documents": [
+   {
+    "kind": "official?",
+    "url": "https://medium.com/p/d11fce37d861",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.certik.com/resources/blog/platypus-finance-incident-analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 7840,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://immunefi.com/blog/industry-trends/platypus-finance-hack-analysis/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 20360,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://blog.solidityscan.com/platypus-stablecoin-usp-hack-analysis-withdraw-funds-without-paying-the-debt-9fa3ef06eddc/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3376,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/platypus-rekt/",
+    "status": 500,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   }
+  ],
+  "usable_docs": 3,
+  "usable_chars": 31576
+ },
+ {
+  "key": "bybit-2025",
+  "dfhl": {
+   "raw_date": "20250221",
+   "name": "Bybit",
+   "raw_label": "Phishing attack",
+   "lost_raw": "1.5B",
+   "reference_urls": [
+    "https://x.com/dhkleung/status/1893073663391604753"
+   ]
+  },
+  "defillama": {
+   "date": "2025-02-21",
+   "name": "Bybit",
+   "classification": "Social Engineering",
+   "technique": "Signer Phishing",
+   "amount_usd": 1400000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "CEX",
+   "returned_funds": 1400000000
+  },
+  "documents": [
+   {
+    "kind": "government",
+    "url": "https://www.ic3.gov/PSA/2025/PSA250226",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3754,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://slowmist.medium.com/bybits-1-5-billion-theft-unveiled-safe-wallet-front-end-code-tampered-84b78f0fa9c2",
+    "status": 403,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false
+   },
+   {
+    "kind": "news",
+    "url": "https://www.bleepingcomputer.com/news/security/lazarus-hacked-bybit-via-a-breached-safe-wallet-developer-machine/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 6022,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/bybit-rekt/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 13867,
+    "usable": true
+   },
+   {
+    "kind": "wikipedia-en",
+    "url": "https://en.wikipedia.org/wiki/Bybit",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 8705,
+    "usable": true
+   },
+   {
+    "kind": "wikipedia-ko",
+    "url": "https://ko.wikipedia.org/wiki/암호화폐와_범죄",
+    "status": 200,
+    "robots_ok": true,
+    "chars": null,
+    "usable": false,
+    "note": "사건당 1문단 언급뿐"
+   }
+  ],
+  "usable_docs": 4,
+  "usable_chars": 32348
+ },
+ {
+  "key": "ronin-2024",
+  "dfhl": null,
+  "defillama": {
+   "date": "2024-08-06",
+   "name": "Ronin Bridge",
+   "classification": "Access Control",
+   "technique": "Uninitialized Proxy",
+   "amount_usd": 12000000,
+   "chain": [
+    "Ethereum"
+   ],
+   "target_type": "DeFi Protocol",
+   "returned_funds": null
+  },
+  "documents": [
+   {
+    "kind": "analysis",
+    "url": "https://rekt.news/roninnetwork-rektII/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 6998,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://www.halborn.com/blog/post/explained-the-ronin-network-hack-august-2024",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 5674,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://threesigma.xyz/blog/ronin-network-12m-exploit-analysis",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 12000,
+    "usable": true
+   },
+   {
+    "kind": "analysis",
+    "url": "https://blog.solidityscan.com/ronin-bridge-hack-analysis-d8f64b8fe683/",
+    "status": 200,
+    "robots_ok": true,
+    "chars": 3904,
+    "usable": true
+   }
+  ],
+  "usable_docs": 4,
+  "usable_chars": 28576
+ }
+]

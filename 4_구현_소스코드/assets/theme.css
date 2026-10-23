@@ -1,0 +1,175 @@
+/* 화면 장식. 색·글꼴 같은 기본 테마는 .streamlit/config.toml 에 있다.
+   Streamlit 의 data-testid 를 기준으로 고른다. */
+
+:root {
+  --eth-violet: #8a8cff;
+  --eth-cyan: #6ee7f9;
+  --eth-glow: rgba(138, 140, 255, 0.18);
+}
+
+/* 화면 위쪽 그라데이션 줄, 오른쪽 위의 은은한 빛, 옅은 점 격자 */
+[data-testid="stApp"] {
+  background:
+    radial-gradient(1200px 500px at 85% -10%, var(--eth-glow), transparent 60%),
+    radial-gradient(800px 400px at -10% 110%, rgba(110, 231, 249, 0.06), transparent 60%),
+    radial-gradient(rgba(138, 140, 255, 0.07) 1px, transparent 1px) 0 0 / 22px 22px,
+    #0b0d17;
+}
+[data-testid="stApp"]::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  z-index: 1000;
+  background: linear-gradient(90deg, var(--eth-violet), var(--eth-cyan), var(--eth-violet));
+}
+[data-testid="stHeader"] {
+  background: transparent;
+}
+
+/* 사이드바 제목: 보라 → 청록 그라데이션 글자 */
+[data-testid="stSidebar"] h1 {
+  background: linear-gradient(90deg, var(--eth-violet), var(--eth-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  letter-spacing: -0.01em;
+}
+[data-testid="stSidebar"] {
+  border-right: 1px solid #262c47;
+}
+
+/* 본문 제목 */
+[data-testid="stMain"] h1 {
+  letter-spacing: -0.02em;
+}
+
+/* 테두리가 있는 상자(색인 현황, 탐색 카드, 펼침): 올리면 보라 테두리 */
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stExpander"] details {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+[data-testid="stVerticalBlockBorderWrapper"]:hover,
+[data-testid="stExpander"] details:hover {
+  border-color: rgba(138, 140, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(138, 140, 255, 0.15), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* 버튼: 올리면 보라 테두리와 글자 */
+[data-testid="stBaseButton-secondary"]:hover {
+  border-color: var(--eth-violet);
+  color: var(--eth-violet);
+}
+
+/* 채팅 입력창 */
+[data-testid="stChatInput"] {
+  border: 1px solid #262c47;
+}
+[data-testid="stChatInput"]:focus-within {
+  border-color: var(--eth-violet);
+  box-shadow: 0 0 0 3px rgba(138, 140, 255, 0.18);
+}
+
+/* 인라인 코드(함수 이름 등)는 청록 글자에 얇은 테두리 */
+[data-testid="stMarkdownContainer"] code {
+  border: 1px solid #22284a;
+  padding: 0.05em 0.35em;
+}
+
+/* 비교표 머리글 */
+[data-testid="stMarkdownContainer"] table th {
+  background: #151a2d;
+  color: var(--eth-violet);
+}
+
+/* ── 첫 화면 머리 (app.py home_hero) ─────────────────────────────────────── */
+.eth-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 2.2rem 2.4rem;
+  border: 1px solid #262c47;
+  border-radius: 1rem;
+  background:
+    linear-gradient(135deg, rgba(138, 140, 255, 0.12), rgba(110, 231, 249, 0.04) 55%, transparent),
+    #10142a;
+  overflow: hidden;
+  position: relative;
+}
+.eth-hero::after {  /* 로고 뒤의 빛 */
+  content: "";
+  position: absolute;
+  right: 4%;
+  top: 50%;
+  width: 340px;
+  height: 340px;
+  transform: translateY(-50%);
+  background: radial-gradient(circle, rgba(138, 140, 255, 0.35), transparent 65%);
+  pointer-events: none;
+}
+.eth-hero-text { position: relative; z-index: 1; max-width: 640px; }
+.eth-eyebrow {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  color: var(--eth-cyan);
+  margin-bottom: 0.8rem;
+}
+.eth-hero-title {
+  font-family: "Space Grotesk", "Noto Sans KR", sans-serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #f2f3fa;
+  letter-spacing: -0.02em;
+}
+.eth-grad {
+  background: linear-gradient(90deg, var(--eth-violet), var(--eth-cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.eth-lead { margin: 1rem 0 1.3rem; color: #aeb3cc; line-height: 1.7; }
+.eth-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.eth-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #2b3255;
+  border-radius: 999px;
+  background: rgba(21, 26, 45, 0.8);
+  color: #aeb3cc;
+  font-size: 0.85rem;
+}
+.eth-chip b { font-family: "JetBrains Mono", monospace; color: #e4e6f2; }
+.eth-hero-art { position: relative; z-index: 1; flex-shrink: 0; }
+.eth-hero-art img {
+  height: 220px;
+  filter: drop-shadow(0 0 28px rgba(138, 140, 255, 0.55));
+  animation: eth-float 6s ease-in-out infinite;
+}
+@keyframes eth-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+@media (max-width: 900px) {
+  .eth-hero { flex-direction: column-reverse; text-align: left; }
+  .eth-hero-art img { height: 140px; }
+}
+
+/* 카드 안 소제목(표준 번호·기능 이름) */
+[data-testid="stVerticalBlockBorderWrapper"] h4 {
+  font-family: "Space Grotesk", "Noto Sans KR", sans-serif;
+  padding-top: 0.2rem;
+}
+
+/* 안내 상자를 보라 계열로 */
+[data-testid="stAlertContentInfo"] {
+  color: #c9cbff;
+}
+[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) > div {
+  background: rgba(138, 140, 255, 0.10);
+  border: 1px solid rgba(138, 140, 255, 0.25);
+}

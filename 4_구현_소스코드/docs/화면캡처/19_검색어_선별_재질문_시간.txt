@@ -1,0 +1,43 @@
+# 같은 질문을 두 번 실행: 검색어 추출·후보 선별 결과, 재수집 여부, 처리 시간 (2026-10-23 14:37)
+# 표준: ERC-5192 (Minimal Soulbound NFTs) · 질문: 잠긴(locked) 상태의 토큰은 다른 주소로 전송할 수 있나요?
+
+## 1회째: $ python scripts/ask.py 5192 "잠긴(locked) 상태의 토큰은 다른 주소로 전송할 수 있나요?"
+[수집] 기본 원문 erc-5192: 색인
+[수집] 검색어: ['ERC-5192 locked transfer behavior', 'ERC-5192 Minimal Soulbound NFTs transfer locked', 'ERC-5192 soulbound token non-transferable rules', 'EIP-5192 which functions are REQUIRED MUST implement to prevent transfers']
+[수집] 후보 15개 → 선택 3개 · 제외 12개
+   선택 C4 (표준 원문) ERC-7066: Lockable Extension for ERC-721 (Final) — ‘locked transfer behavior’와 lockable ERC-721 전송 제약을 다뤄, 잠김 상태 전송 가능 여부에 직접 관련될 가능성이 큼
+   선택 C2 (표준 원문) ERC-721: Non-Fungible Token Standard (Final) — ERC-721 기본 전송(transferFrom/safeTransferFrom) 동작을 확인하는 데 필요하며, 잠김/제한이 ERC-721과 어떻게 다른지 비교 근거로 유용함
+   선택 C1 (표준 원문) ERC-165: Standard Interface Detection (Final) — 질문이 ‘locked(잠김) 상태’의 전송 가능 여부라면 ERC-5192의 soulbound/잠김 의미와 전송 제약을 직접 확인해야 함
+   제외 C3 (표준 원문) ERC-7758: Transfer With Authorization (Review) — Transfer With Authorization은 락 상태 전송보다는 서명 기반 권한부여 일반을 다룰 가능성이 커서 질문과 직접 매칭이 어려움
+   제외 C5 (표준 원문) ERC-8161: Transferable Tokenized Vault Requests (Final) — 토큰화된 금고(vault) 요청의 전송성 확장으로, ‘locked 상태 NFT 전송 가능 여부’와의 직접 연관성이 불명확함
+   제외 C6 (표준 원문) ERC-7634: Limited Transfer Count NFT (Final) — 전송 횟수 제한(transfer count cap)이지 ‘locked(잠김) 상태’의 전송 불가/가능 동작을 설명한다는 단서가 부족함
+   제외 C7 (표준 원문) ERC-5484: Consensual Soulbound Tokens (Final) — 컨센추얼 soulbound로서 잠김(locked) 메커니즘과 질문의 ‘전송 가능 여부’가 동일하지 않을 수 있음
+   제외 C8 (표준 원문) ERC-5516: Soulbound Multi-owner Tokens (Final) — 멀티오너 soulbound로, ‘잠김 상태’ 정의/동작이 ERC-5192의 locked 전송 개념과 일치하는지 불명확함
+   제외 C9 (토론) Ethereum Magicians · ERC-5192 공식 토론 — 공식 토론은 유용할 수 있으나, 제목/설명만으로 ‘locked 전송 가능 여부’를 직접 답할 문서인지 확신이 어려움
+   제외 C10 (토론) Ethereum Magicians · EIP-5058: ERC-721 Lockable Standard — 다른 잠금/ SBT 제안에 대한 개인 평가 성격의 토론으로 보이며 질문의 잠김 전송 규칙을 직접 규정했는지 불명확함
+   제외 C11 (토론) Ethereum Magicians · ERC-6982: Default Lockable Proposal — ‘Lockable Standard’ 전반을 다루는 토론으로 보이며 ERC-5192의 locked 전송 규칙에 대한 직접 답변 근거로는 불확실함
+   제외 C12 (토론) Ethereum Magicians · ERC: Tokenizing Withdrawal Claims for Async 4626 Vaults — ERC-4626 출금 영수증(비동기 청구) 관련 토론으로 질문과 무관
+   제외 C13 (토론) Ethereum Magicians · ERC-8414: Token-Bound Task Tenders — Task Tenders 인터페이스로, NFT 잠김 전송 규칙과 관계가 없음
+   제외 C14 (토론) Ethereum Magicians · ERC-6956: Asset-Bound Non-Fungible Tokens — 다른 제안에서 ERC-5192를 언급하는 맥락일 가능성이 커, 질문(locked 전송 가능 여부)에 대한 명시 규정 문서로 보기 어려움
+   제외 C15 (토론) Ethereum Magicians · ERC-7558: Minimal Lockable Range NFTs — ‘Minimal Lockable Range NFTs’ 관련 토론으로 보이며 ERC-5192의 locked 전송 가능 여부를 직접 다룬다고 단정하기 어려움
+   색인 erc-7066: 청크 21개
+   색인 erc-721: 청크 48개
+   색인 erc-165: 청크 17개
+
+아니요. ERC-5192에서 토큰이 `locked` 상태(= `function locked(...)`이 `true`를 반환)인 경우, **해당 토큰을 한 계정에서 다른 계정으로 전송하는 모든 ERC-721 전송 관련 함수는 반드시 예외를 발생(throw)해야 합니다.** [근거 6] 
+
+답변에 사용한 근거 1건 (검색된 근거 12건 중)
+  [근거 6] (표준 원문) ERC-5192: Minimal Soulbound NFTs › Specification › Contract Interface  https://ercs.ethereum.org/ERCS/erc-5192#contract-interface
+
+>> 1회째 전체 처리 시간: 49.8초
+
+## 2회째: $ python scripts/ask.py 5192 "잠긴(locked) 상태의 토큰은 다른 주소로 전송할 수 있나요?"
+[수집] 기본 원문 erc-5192: 이미 색인됨
+[수집] 같은 질문의 관련 문서를 이미 수집함
+[수집] 검색에 함께 쓸 검색어: ['ERC-5192 locked transfer behavior', 'ERC-5192 Minimal Soulbound NFTs transfer locked', 'ERC-5192 soulbound token non-transferable rules', 'EIP-5192 which functions are REQUIRED MUST implement to prevent transfers']
+아니요. `locked(...)`가 `true`인(즉 잠긴) 토큰의 경우, 그 토큰을 **한 계정에서 다른 계정으로 전송하는** 모든 `EIP-721` 전송 관련 함수는 **반드시 예외를 발생시켜야** 합니다. [근거 6] 
+
+답변에 사용한 근거 1건 (검색된 근거 12건 중)
+  [근거 6] (표준 원문) ERC-5192: Minimal Soulbound NFTs › Specification › Contract Interface  https://ercs.ethereum.org/ERCS/erc-5192#contract-interface
+
+>> 2회째 전체 처리 시간: 14.4초

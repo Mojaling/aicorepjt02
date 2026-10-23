@@ -1,0 +1,30 @@
+# 화면 테마: 이더리움 개발 도구 느낌의 어두운 테마 (보라 #8A8CFF · 청록 #6EE7F9).
+# 세부 장식(제목 그라데이션, 카드 강조 등)은 assets/theme.css 에 있다.
+# 글꼴은 Google Fonts 에서 받는다. 인터넷이 없으면 기본 글꼴로 보인다.
+
+[server]
+# static/ 폴더(로고 이미지)를 app/static/ 주소로 제공한다. 첫 화면 머리의 로고가 쓴다.
+enableStaticServing = true
+
+[theme]
+base = "dark"
+primaryColor = "#8A8CFF"
+backgroundColor = "#0B0D17"
+secondaryBackgroundColor = "#151A2D"
+textColor = "#E4E6F2"
+linkColor = "#A9ABFF"
+borderColor = "#262C47"
+showWidgetBorder = true
+codeTextColor = "#6EE7F9"
+codeBackgroundColor = "#10142A"
+baseRadius = "0.6rem"
+buttonRadius = "0.5rem"
+# 본문은 한글이 있는 Noto Sans KR, 제목은 Space Grotesk(한글은 Noto Sans KR로 대체), 코드는 JetBrains Mono
+font = "'Noto Sans KR':https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap, sans-serif"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap, 'Noto Sans KR', sans-serif"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap, monospace"
+
+[theme.sidebar]
+backgroundColor = "#0F1222"
+secondaryBackgroundColor = "#181D33"
+borderColor = "#262C47"
